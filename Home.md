@@ -11,3 +11,4 @@ Welcome to the pds4ivy wiki!
     * Object_Orientation_Clock_Angles
   * Geometry_Orbiter
   * Geometry_Lander
+* Label tree, allowing user to select image to display when there are multiple images.
