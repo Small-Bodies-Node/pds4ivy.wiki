@@ -12,3 +12,4 @@ Welcome to the pds4ivy wiki!
   * Geometry_Orbiter
   * Geometry_Lander
 * Label tree, allowing user to select image to display when there are multiple images.
+* Support for Array_3D_Image
